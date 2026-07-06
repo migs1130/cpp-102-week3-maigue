@@ -1,0 +1,5 @@
+Start program
+get the fixed rate fare on location 1 (num1)
+get the fixed rate fare on location 2 (num2)
+subtract num1 and num2 together and store the result in sum
+End program

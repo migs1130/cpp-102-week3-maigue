@@ -1,0 +1,6 @@
+START
+INPUT location1
+INPUT location2
+PROCESS sum = location1 - location2
+DISPLAY sum
+END

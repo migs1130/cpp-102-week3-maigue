@@ -1,0 +1,6 @@
+START
+INPUT passing score
+INPUT failing score
+PROCESS sum = add exam 1,2,3 then divide it by 3 to get the passing/failing score
+DISPLAY sum
+END

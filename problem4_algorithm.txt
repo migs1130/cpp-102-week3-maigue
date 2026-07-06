@@ -1,0 +1,6 @@
+Start program
+get the passing score on the three exam (num1)
+get the failing score on the three exam (num2)
+Add the three scores on the exam then divide the sum of those three exams by three 
+Display the average of the three exams
+End program

@@ -1,0 +1,6 @@
+START
+INPUT lenght
+INPUT width
+DISPLAY sum
+PROCESS sum = lenght + width
+END

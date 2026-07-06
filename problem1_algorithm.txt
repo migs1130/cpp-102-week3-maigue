@@ -1,0 +1,5 @@
+Start program
+Get the vacant seats in the auditorium left side (num1)
+Get the vacant seats in the auditorium right side (num2)
+Add num 1 and num 2 together and store the result in sum
+End the program
